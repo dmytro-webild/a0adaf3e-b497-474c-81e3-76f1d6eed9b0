@@ -110,7 +110,7 @@ export default function SabziBazarLanding() {
             },
             {
               id: "snacks-sweets",              brand: "Sabzi Selection",              name: "Snacks & Sweets",              price: "Favorite Treats",              rating: 5,
-              reviewCount: "Traditional Favorites",              imageSrc: "http://img.b2bpic.net/free-photo/top-view-food-banquet_23-2149893468.jpg",              imageAlt: "South Asian snacks and desserts"
+              reviewCount: "Traditional Favorites",              imageSrc: "http://img.b2bpic.net/free-photo/top-view-food-banquet_23-2149893468.jpg?_wi=1",              imageAlt: "South Asian snacks and desserts"
             },
             {
               id: "frozen",              brand: "Sabzi Selection",              name: "Frozen Foods",              price: "Ready-to-Cook",              rating: 5,
@@ -118,7 +118,7 @@ export default function SabziBazarLanding() {
             },
             {
               id: "household",              brand: "Sabzi Selection",              name: "Household Items",              price: "Daily Essentials",              rating: 5,
-              reviewCount: "Quality Supplies",              imageSrc: "http://img.b2bpic.net/free-photo/top-view-food-banquet_23-2149893468.jpg",              imageAlt: "Household cleaning and essentials"
+              reviewCount: "Quality Supplies",              imageSrc: "http://img.b2bpic.net/free-photo/top-view-food-banquet_23-2149893468.jpg?_wi=2",              imageAlt: "Household cleaning and essentials"
             },
             {
               id: "beverages",              brand: "Sabzi Selection",              name: "Beverages",              price: "Specialty Drinks",              rating: 5,
